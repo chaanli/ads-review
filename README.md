@@ -1,61 +1,53 @@
-# 广告过审解决方案
+# ads-review — Ad Cloaking Traffic Filter
 
-本项目用于研究 **广告落地页访问控制与广告审核访问识别技术**。
-
-适用于以下广告平台研究：
-
-- Google Ads
-- Facebook Ads
-- TikTok Ads
-
----
-
-# 常见广告问题
-
-广告投放过程中经常会遇到：
-
-- 广告拒审
-- 落地页被扫描
-- 广告账户封禁
-- 机器人访问
-
----
-
-# 示例原理
-
-系统根据访问者环境识别：
-
-- UserAgent
-- IP来源
-- 设备类型
-- 是否为爬虫
-
-然后返回不同页面。
-
-示例：
-
-审核访问 → 显示安全页面  
-真实用户 → 显示落地页
-
----
-
-# 关键词
-
-广告过审  
-Google广告过审  
-Facebook广告过审  
-TikTok广告过审  
-广告落地页审核  
-
----
-
-# 无相盾广告流量安全系统
-
-https://wuxiangdun.com/
-
-提供：
-
-- 广告流量过滤
-- Bot识别
-- 域名安全防护
-- 流量访问控制
+> Advanced traffic filtering system for media buyers. Protects ad accounts on Facebook, Google, TikTok, and more.
+>
+> ---
+>
+> ## What is Ad Cloaking?
+>
+> Ad cloaking shows **different content** to ad platform reviewers vs real users. It protects your landing pages and ad accounts from bans.
+>
+> Used by performance marketers running:
+> - Finance and insurance offers
+> - - Health and supplement products
+>   - - Dropshipping and ecommerce
+>     - - Crypto and trading platforms
+>      
+>       - ---
+>
+> ## How It Works
+>
+> Three-layer detection system:
+>
+> 1. **IP detection** — 2,000+ bot IP database, updated daily
+> 2. 2. **Browser fingerprinting** — Canvas, WebGL, WebRTC analysis
+>    3. 3. **Behavior analysis** — Mouse movement, scroll patterns, click timing
+>      
+>       4. Real users see your offer page. Bots and reviewers see a safe page.
+>      
+>       5. ---
+>      
+>       6. ## Key Features
+>
+> - 99.7%+ bot detection accuracy
+> - - Server-side pixel CAPI support for Facebook, TikTok, Google
+>   - - Blocks VPN, Proxy, Tor, datacenter traffic
+>     - - HMAC-SHA256 tamper-proof security
+>       - - Response time under 50ms per request
+>        
+>         - ---
+>
+> ## Resources
+>
+> - Video Tutorial: https://www.youtube.com/watch?v=YLilhzXlaTo
+> - - Technical Blog: https://blog.huzhan.com/cloak/article/9626
+>   - - WuXiang Shield: https://wuxiangdun.com
+>    
+>     - ---
+>
+> ## Contact
+>
+> - Support Bot: https://t.me/java2018_bot
+> - - Technical: https://t.me/java2019
+>   - 
