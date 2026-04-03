@@ -1,0 +1,51 @@
+# Ad Cloaking Traffic Filter Configuration
+# Copy to config.yaml and fill in your values
+
+detection:
+  ip_check: true
+  fingerprint_check: true
+  behavior_check: true
+  
+  ip_database:
+    update_interval: 86400
+    database_path: "data/bot_ips.txt"
+    sources:
+      - "internal"
+      - "firehol"
+      
+  fingerprint:
+    canvas: true
+    webgl: true
+    webrtc: true
+    audio: true
+    
+  behavior:
+    min_mouse_events: 3
+    min_scroll_depth: 10
+    min_time_on_page: 2
+    
+security:
+  hmac_key: "YOUR-SECRET-KEY-HERE"
+  token_ttl: 300
+
+pixel:
+  facebook_capi:
+    access_token: "YOUR_FB_TOKEN"
+    pixel_id: "YOUR_PIXEL_ID"
+  tiktok_events:
+    access_token: "YOUR_TT_TOKEN"
+    pixel_id: "YOUR_TT_PIXEL"
+  google_enhanced:
+    measurement_id: "G-XXXXXXX"
+    api_secret: "YOUR_SECRET"
+
+server:
+  host: "0.0.0.0"
+  port: 8080
+  workers: 4
+
+logging:
+  level: "INFO"
+  file: "logs/cloaking.log"
+  max_size_mb: 10
+
